@@ -1,0 +1,6 @@
+{
+  "session_id": "test-session-12345",
+  "transcript_path": "/path/to/conversation.json",
+  "cwd": "/Users/tarq/Development/ps-terraform-private",
+  "hook_event_name": "startup"
+}

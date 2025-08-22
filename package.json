@@ -1,0 +1,16 @@
+{
+  "name": "launchdarkly-claude-startup-hook",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "chris tarquini <ctarquini@launchdarkly.com>",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@launchdarkly/node-server-sdk": "^9.10.1",
+    "@launchdarkly/server-sdk-ai": "^0.11.0"
+  }
+}
