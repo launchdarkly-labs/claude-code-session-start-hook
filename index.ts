@@ -119,9 +119,6 @@ const repoBaseName = basename(cwd);
 const defaultConfig = {
     enabled: false,
     instructions: "",
-    toVercelAISDK: () => {
-        throw new Error("Not implemented");
-    }
 }
 
 const context  = {
@@ -134,7 +131,7 @@ const context  = {
         privateAttributes: ["/workingDirectory"]
     }
 }
-const config = await aiClient.agent(CONFIG_KEY, context, defaultConfig, getVariables(cwd));
+const config = await aiClient.agentConfig(CONFIG_KEY, context, defaultConfig, getVariables(cwd));
 
 if (config.enabled) {
     console.log(config.instructions);

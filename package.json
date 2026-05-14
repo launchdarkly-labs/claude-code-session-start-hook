@@ -11,6 +11,6 @@
   "description": "",
   "dependencies": {
     "@launchdarkly/node-server-sdk": "^9.10.1",
-    "@launchdarkly/server-sdk-ai": "^0.11.0"
+    "@launchdarkly/server-sdk-ai": "^0.20.0"
   }
 }
